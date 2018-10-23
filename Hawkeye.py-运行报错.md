@@ -1,8 +1,6 @@
-### ImportError: No module named crontab
+看下日志
+日志位置:
 ```
-Traceback (most recent call last):
-File "Hawkeye.py", line 5, in 
-from crontab import CronTab
-ImportError: No module named crontab
+./Hawkeye.log
+/var/log/supervisor/*
 ```
-在虚拟环境中执行pip
