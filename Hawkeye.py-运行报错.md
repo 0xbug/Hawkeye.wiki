@@ -4,3 +4,8 @@
 ./Hawkeye.log
 /var/log/supervisor/*
 ```
+
+```
+docker exec xxx tail -f Hawkeye.log
+docker exec xxx tail -f /var/log/supervisor/*
+```
